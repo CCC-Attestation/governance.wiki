@@ -9,5 +9,5 @@ The Confidential Compute Consortium has allocated $2,000 per year for Attestatio
    * a brief description of the travel expense and purpose
    * a brief paragraph explaining how the activity aligns with the [CCC Attestation SIG charter](https://github.com/CCC-Attestation/governance)
 1. Notify the [CCC Attestation SIG chairs](https://github.com/CCC-Attestation/governance/blob/main/governance.md#current-leads)
-1. The CCC Attestation SIG chairs will process the request offline and respond. To support activity across the entire community, the chairs will approve a maximum of $500 per activity.
+1. Once notified, the CCC Attestation SIG chairs will typically process the request within a few days and will strive to take no longer than two weeks. Once two co-chairs have approved, the request is considered approved.  To support activity across the entire community, the chairs will approve a maximum of $500 per activity.
 1. An approved request can be emailed to the CCC for consideration ([operations@confidentialcomputing.io](mailto:operations@confidentialcomputing.io)).
