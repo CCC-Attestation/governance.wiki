@@ -1,6 +1,8 @@
 ## Overview
 
-The Confidential Compute Consortium has allocated $2,000 per year for Attestation SIG related travel expenses.  To request reimbursement, follow these steps.
+The Confidential Compute Consortium has allocated $2,000 per year for Attestation SIG related travel expenses.  To request reimbursement, follow these steps.  
+
+Note that the maximum reimbursement per activity is $500.  If the activity cost surpasses this amount and is in scope for other CCC SIGs or projects, the requestor may want to seek reimbursement from these also.
 
 ## Steps
 
